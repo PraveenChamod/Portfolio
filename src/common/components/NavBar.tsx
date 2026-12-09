@@ -19,13 +19,6 @@ function NavBar() {
     };
   }, []);
 
-  const handleScrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   return (
     <header
       className={`fixed top-0 left-0 w-full z-40 transition-shadow duration-300 bg-[#101014] ${
@@ -36,17 +29,17 @@ function NavBar() {
         <nav className="container mx-auto flex justify-center items-center">
           <div className="links">
             <ul className="flex flex-row gap-x-4 sm:gap-x-14 sm:text-lg md:gap-x-14 md:text-xl lg:gap-x-20 lg:text-xl text-md list-none">
-              <li onClick={() => handleScrollToSection("home")}>
-                <button>Home</button>
+              <li>
+                <a href="#home">Home</a>
               </li>
-              <li onClick={() => handleScrollToSection("about")}>
-                <button>About</button>
+              <li>
+                <a href="#about">About</a>
               </li>
-              <li onClick={() => handleScrollToSection("project")}>
-                <button>Projects</button>
+              <li>
+                <a href="#project">Projects</a>
               </li>
-              <li onClick={() => handleScrollToSection("contact")}>
-                <button>Contact</button>
+              <li>
+                <a href="#contact">Contact</a>
               </li>
             </ul>
           </div>

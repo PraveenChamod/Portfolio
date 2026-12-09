@@ -1,7 +1,7 @@
-export { ReactComponent as HomeIcon } from './Home.svg';
-export { ReactComponent as AboutMeIcon } from './AboutMe.svg';
-export { ReactComponent as BlogsIcon } from './Blogs.svg';
-export { ReactComponent as ProjectIcon } from './Project.svg';
-export { ReactComponent as PublicationsIcon } from './Publications.svg';
-export { ReactComponent as MailIcon } from './Mail.svg';
-export { ReactComponent as PhoneIcon } from './Phone.svg';
+export { default as HomeIcon } from './Home.svg?react';
+export { default as AboutMeIcon } from './AboutMe.svg?react';
+export { default as BlogsIcon } from './Blogs.svg?react';
+export { default as ProjectIcon } from './Project.svg?react';
+export { default as PublicationsIcon } from './Publications.svg?react';
+export { default as MailIcon } from './Mail.svg?react';
+export { default as PhoneIcon } from './Phone.svg?react';

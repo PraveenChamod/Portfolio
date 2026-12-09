@@ -2,10 +2,6 @@
   text-align: center;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 @font-face {
   font-family: 'Gilroy';
   src: url('./assets/fonts/gilroy-medium.ttf') format('truetype');
